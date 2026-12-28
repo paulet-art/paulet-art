@@ -11,24 +11,6 @@ Before AIMS, I worked with data at the World Food Programme and UN-Habitat, on S
 - Optimisation and efficient training
 - Robustness when data is noisy or incomplete
 
-### 🛠️ Tools
-
-**Machine learning and computation**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,pandas,numpy,tensorflow,pytorch,matplotlib&perline=6" alt="Python, pandas, NumPy, TensorFlow, PyTorch, Matplotlib"/>
-
-**Data engineering**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=spark,pyspark,dbt,airflow,snowflake,postgres,mysql,sqlite,docker&perline=9" alt="Apache Spark, PySpark, dbt, Airflow, Snowflake, PostgreSQL, MySQL, SQLite, Docker"/>
-
-**Visualisation**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pbi,tableau,plotly,matplotlib&perline=4" alt="Power BI, Tableau, Plotly, Matplotlib"/>
-
-**Workflow**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,bash,linux,vscode,jupyter&perline=6" alt="Git, GitHub, Bash, Linux, VS Code, Jupyter"/>
-
 ### 🤝 Connect
 
 I co-lead the Kenya Tableau User Group and write about data on DEV. I'm always glad to connect and talk about research, collaborations and machine learning.
