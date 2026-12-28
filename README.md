@@ -11,12 +11,6 @@ Before AIMS, I worked with data at the World Food Programme and UN-Habitat, on S
 - Optimisation and efficient training
 - Robustness when data is noisy or incomplete
 
-### 📌 Projects
-- **Data Quality and Machine Learning** *(in progress)*: how missing data and label noise affect model performance
-- **Expedia Hotel Recommendations**: distributed machine learning with Apache Spark and Spark MLlib
-- **Mobile Payments in Kenya**: Central Bank of Kenya data with dbt, DuckDB and Power BI
-- **SQL Data Warehouse**: layered data modelling, validation and quality checks
-
 ### 🛠️ Tools
 
 **Machine learning and computation**
