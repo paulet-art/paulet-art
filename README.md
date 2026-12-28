@@ -1,6 +1,10 @@
-# Hi, I'm Paulet 👋
+<h1 align="left">Hi, I'm Paulet 👋</h1>
 
-I'm an MSc Mathematical Sciences student at **AIMS Rwanda** and a **Mastercard Foundation Scholar**, with a BSc in Mathematics and Computer Science from JKUAT.
+<img align="right" width="300"
+src="https://media.tenor.com/AlUkiGkR2j8AAAAe/new-game-ahagon-umiko-programming.png"
+alt="Girl programming at her computer" />
+
+MSc Mathematical Sciences student at **AIMS Rwanda** and a **Mastercard Foundation Scholar**, with a BSc in Mathematics and Computer Science from JKUAT.
 
 I'm interested in a simple question: **how much of what a model learns is really decided by its data?**
 
